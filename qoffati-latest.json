@@ -1,1 +1,1 @@
-{"code": 73, "name": "b73", "url": "https://github.com/andoria43/Qoffati-Andoria-updates/releases/download/b73/Qoffati-b73.apk", "size": 26781000, "patches": {}}
+{"code": 74, "name": "b74", "url": "https://github.com/andoria43/Qoffati-Andoria-updates/releases/download/b74/Qoffati-b74.apk", "size": 26782148, "patches": {"73": {"url": "https://github.com/andoria43/Qoffati-Andoria-updates/releases/download/b74/delta-from-73.patch", "size": 3628769}, "72": {"url": "https://github.com/andoria43/Qoffati-Andoria-updates/releases/download/b74/delta-from-72.patch", "size": 3635740}}}
